@@ -1,3 +1,9 @@
+查看当前lsn 
+select pg_current_wal_lsn();
+
+查看lsn对应wal文件
+select pg_walfile_name(pg_current_wal_lsn());
+
 查看所有复制槽
 select * from pg_replication_slots
 
